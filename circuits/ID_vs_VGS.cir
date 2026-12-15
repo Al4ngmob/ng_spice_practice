@@ -13,6 +13,8 @@ M1 D G 0 0 N_18_MM W=1u L=0.18u
 
 dc VGS 0 1.8 0.01
 
+print -i(VDS)
+
 plot -i(VDS)
 
 .endc

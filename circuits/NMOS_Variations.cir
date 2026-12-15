@@ -1,0 +1,23 @@
+*------------------------------------------------
+* NMOS - Familia ID vs VDS
+*------------------------------------------------
+
+.lib 'C:\librerias\UMC018\MM180_TWINWELL\MM180_HSPICE_MAIN_V161.lib' TT
+
+VGS G 0 DC 0
+VDS D 0 DC 0
+
+M1 D G 0 0 N_18_MM W=1u L=0.18u
+
+.control
+
+*dc VDS 0 1.8 0.01 VGS 0.4 1.8 0.2
+dc VGS 0 1.8 0.01 VDS 0 1.8 0.2
+
+print -i(VDS)
+
+plot -i(VDS)
+
+.endc
+
+.end
