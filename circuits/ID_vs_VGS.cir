@@ -1,0 +1,10 @@
+*--------------------------------------------------
+NMOS - ID vs VDS
+*--------------------------------------------------
+
+.lib 'C:\librerias\UMC018\MM180_TWINWELL\MM180_HSPICE_MAIN_V161.lib' TT
+
+VGS G 0 DC 0
+VDS D0 DC 0
+
+M1 D G 0 0 N_18
