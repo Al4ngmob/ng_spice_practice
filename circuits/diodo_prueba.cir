@@ -1,0 +1,18 @@
+* Prueba de rectificador de media onda con diodo 1N4148
+V1 in 0 SIN(0 5 1k)
+D1 in out D1N4148
+R1 out 0 1k
+
+* Modelo simple de diodo de silicio
+.model D1N4148 D(Is=2.52n Rs=0.568 N=1.752 Cjo=4p M=0.4 tt=20n)
+
+* Simulacion transitoria de 3 ms (3 ciclos de 1 kHz)
+.tran 10u 3m
+
+* Bloque de control para graficar automaticamente en modo interactivo
+.control
+run
+plot v(in) v(out)
+.endc
+
+.end
