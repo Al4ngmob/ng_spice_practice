@@ -8,9 +8,16 @@
     "reveal": "always"
   },
   {
-    "label": "Simular con ngspice (Batch -> .raw)",
+    "label": "Simular con ngspice (Batch -> .raw + .lis)",
     "command": "/home/al4ngmob/workspace/Semiconductores/ngspice/.zed/simular.sh batch \"$ZED_FILE\" \"$ZED_DIRNAME\" \"$ZED_STEM\"",
     "cwd": "/mnt/c/Users/alang/OneDrive/Escritorio/Programas/Spice64/bin",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Limpiar resultados (.raw y .lis)",
+    "command": "find /home/al4ngmob/workspace/Semiconductores/ngspice -type f \\( -name '*.raw' -o -name '*.lis' \\) -delete -print",
     "use_new_terminal": false,
     "allow_concurrent_runs": false,
     "reveal": "always"
