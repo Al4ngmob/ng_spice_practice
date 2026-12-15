@@ -1,0 +1,22 @@
+*------------------------------------------------
+* NMOS - ID vs VGS
+*------------------------------------------------
+
+.lib 'C:\librerias\UMC018\MM180_TWINWELL\MM180_HSPICE_MAIN_V161.lib' TT
+
+*VGS G 0 DC 0
+VGS G 0 DC 0.9
+VDS D 0 DC 1.8
+
+M1 D G 0 0 N_18_MM W=1u L=0.18u
+
+.control
+
+*dc VGS 0 1.8 0.01
+dc VDS 0 1.8 0.01
+
+plot -i(VDS)
+
+.endc
+
+.end
