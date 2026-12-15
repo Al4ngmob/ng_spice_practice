@@ -1,0 +1,21 @@
+# ngspice simulation outputs & logs
+*.raw
+*.out
+*.log
+*.dat
+*.csv
+*.txt
+*.ps
+*.eps
+
+# Temporary files
+*temp*
+*.tmp
+*.bak
+*~
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
